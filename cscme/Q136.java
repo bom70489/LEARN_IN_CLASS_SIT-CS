@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class RecursiveBinary {
+public class Q136 {
 
     public static String binary(int a){
       if(a < 2) {

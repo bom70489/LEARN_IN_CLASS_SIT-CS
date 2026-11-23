@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Vm {
+public class Q70 {
 	public static void main(String args[]){
 		VendingMachine vm = new VendingMachine();
 		Product p1 = new Product("Pepsi", 13, 110);

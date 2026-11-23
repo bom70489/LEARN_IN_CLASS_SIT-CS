@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.HashSet;
 import java.util.Scanner;
 
@@ -17,7 +16,7 @@ public class HashsSet {
 
         ArrayList<Character> sorts = new ArrayList<Character>();
         sorts.addAll(words);
-        Collections.sort(sorts);
+        sorts.sort(null);
 
         for(int i = 0; i < sorts.size(); i++) {
             System.out.print(sorts.get(i) + " ");

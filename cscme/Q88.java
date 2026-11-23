@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-public class Bank {
+public class Q88 {
     public static void main(String[] args) {
       //DO NOT MODIFY!!
         // Create SavingAccounts

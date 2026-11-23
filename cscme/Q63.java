@@ -1,4 +1,4 @@
-public class Cars {
+public class Q63 {
   public static void main(String[] args){
   		Car car1 = new Car(15012016);
 		Car car2 = new Car(20022011, "Jajuar XKR-S", "Blue", "Paul");

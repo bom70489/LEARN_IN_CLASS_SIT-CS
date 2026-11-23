@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class RecursivePower {
+public class Q135 {
 	public static int power(int a,int b){
 		if(b == 0) {
 			return 1;

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class RecursiveLogarithm {
+public class Q138 {
 	public static int log(int a, int b){
 		if(a == 1) {
 			return 0;

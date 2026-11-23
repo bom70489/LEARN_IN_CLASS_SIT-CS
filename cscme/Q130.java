@@ -1,4 +1,4 @@
-public class Student1 {
+public class Q130 {
     public static void main(String[] args) {
        	// DO NOT MODIFY THE DRIVER CLASS
         Student boy = new Student(1133,"Thanaphon",'M',73);
